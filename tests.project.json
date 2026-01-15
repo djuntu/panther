@@ -1,0 +1,25 @@
+{
+	"name": "panther-test",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"Panther": {
+				"$path": "lib"
+			},
+            "Bin": {
+                "$path": "bin/assets"
+            }
+		},
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "StarterPlayerScripts": {
+                "$path": "bin/client"
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "$path": "bin/server"
+        }
+	}
+}

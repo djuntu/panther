@@ -1,0 +1,11 @@
+[package]
+name = "djuntu/panther"
+authors = "Djuntu <>"
+description = "Life-cycle entity state-control management library for Roblox instances."
+license = "MIT"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["lib", "lib/**", "default.project.json", "LICENSE", "wally.toml", "wally.lock"]
+
+[dependencies]

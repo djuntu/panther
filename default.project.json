@@ -1,0 +1,6 @@
+{
+  "name": "panther",
+  "tree": {
+    "$path": "lib"
+  }
+}
